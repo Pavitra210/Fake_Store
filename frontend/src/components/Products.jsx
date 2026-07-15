@@ -5,7 +5,7 @@ function Products() {
     const [loading, setLoading] = useState(true);
 
     useEffect(() => {
-        fetch('https://fakestoreapi.com/products')
+        fetch('http://localhost:8000/api/products/')
             .then((res) => res.json())
             .then((data) => {
                 setProducts(data);
@@ -40,10 +40,10 @@ const styles = {
         padding: '20px'
     },
     card: {
-        border: '1px solid #ddd',
+        border: '1px solid #846d6d',
         borderRadius: '8px',
         padding: '15px',
-        textAlign: 'center'
+        textAlign: 'center',
     },
     image: {
         width: '100%',
