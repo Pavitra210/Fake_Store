@@ -11,4 +11,4 @@ A full-stack e-commerce website built using React and backend technologies.
 ![Login](screenshots/login.png)
 
 ### Products Page
-![Products](screenshots/products.png)
+![Products](screenshots/Products.png)
