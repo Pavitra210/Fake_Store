@@ -1,64 +1,14 @@
-# 🛒 Fake Store E-Commerce Website
+# Fake Store
 
-## 📌 Overview
-A full-stack e-commerce website where users can view products, register/login, and interact with products through APIs.
+A full-stack e-commerce website built using React and backend technologies.
 
-## 🚀 Features
+## Screenshots
 
-- User Registration and Login
-- Product Listing
-- Product Details
-- Backend API Integration
-- Database Storage
-- Responsive UI
+### Home Page
+![Home](screenshots/home.png)
 
-## 🛠️ Technologies Used
+### Login Page
+![Login](screenshots/login.png)
 
-Frontend:
-- React.js
-- HTML
-- CSS
-- JavaScript
-
-Backend:
-- Django / Flask
-- REST API
-
-Database:
-- MongoDB
-
-## 📂 Project Structure
-
-Frontend
- ├── components
- ├── pages
- └── assets
-
-Backend
- ├── APIs
- ├── Models
- └── Database
-
-## ▶️ How to Run
-
-Frontend:
-
-npm install
-
-npm run dev
-
-
-Backend:
-
-pip install -r requirements.txt
-
-python manage.py runserver
-
-
-## 📸 Screenshots
-
-(Add website screenshots here)
-
-## 👨‍💻 Author
-
-Pavitra Reddy
+### Products Page
+![Products](screenshots/products.png)
