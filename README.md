@@ -131,7 +131,7 @@ python manage.py runserver
 **Pavitra Reddy**
 
 * GitHub: https://github.com/Pavitra210
-* LinkedIn: Add your LinkedIn profile here
+* LinkedIn: https://www.linkedin.com/in/pavitra-reddy-analytics/
 
 ---
 
